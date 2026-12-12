@@ -1,0 +1,22 @@
+=== Estructura completa del pedido ===
+[Pedido de la tienda] empaque $5.00, tara 0.5 kg
+  - Manzana: 10.0 kg x $32.50/kg = $325.00
+  [Caja de verduras] empaque $12.00, tara 0.8 kg
+    - Tomate: 5.5 kg x $18.00/kg = $99.00
+    - Lechuga: 6 pzas x $14.50 = $87.00
+  [Caja tropical] empaque $8.00, tara 0.6 kg
+    - Mango: 12 pzas x $9.00 = $108.00
+    [Bolsa de limones] empaque $2.50, tara 0.1 kg
+      - Limón: 2.0 kg x $22.00/kg = $44.00
+
+=== La MISMA operación sobre una hoja y sobre compuestos ===
+Manzana -> precio $325.00, peso 10.00 kg
+Caja de verduras -> precio $198.00, peso 8.70 kg
+Caja tropical -> precio $162.50, peso 6.90 kg
+Pedido de la tienda -> precio $690.50, peso 26.10 kg
+
+=== Quitar la caja de verduras del pedido ===
+Pedido de la tienda -> precio $492.50, peso 17.40 kg
+
+=== Una caja no puede contenerse a sí misma ===
+   Error controlado: Una caja no puede contenerse a sí misma
